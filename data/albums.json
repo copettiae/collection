@@ -1796,17 +1796,16 @@
 {"id":1796,"name":"Like It Is At The Mesa Arts Center Deluxe Edition","year":2015,"artist":["Yes"],"media":["CD"],"genre":["Prog Rock"],"country":"USA","image":["img/1524.jpg"],"description":"","decade":2010,"related":["The Yes Family","The Artist"]},
 {"id":1797,"name":"Like It Is At The Mesa Arts Center Deluxe Edition","year":2015,"artist":["Yes"],"media":["DVD"],"genre":["Prog Rock"],"country":"USA","image":["img/1524.jpg"],"description":"","decade":2010,"related":["The Yes Family","The Artist"]},
 {"id":1798,"name":"Indigo Kitalbum","year":2026,"artist":["Asia"],"media":["Misc"],"genre":["Prog Rock"],"country":"UK","image":["img/1798.jpg","img/1798-2.jpg","img/1798-3.jpg","img/1798-4.jpg","img/1798-5.jpg","img/1798-6.jpg","img/1798-7.jpg","img/1798-8.jpg","img/1798-9.jpg","img/1798-10.jpg","img/1798-11.jpg","img/1798-12.jpg","img/1798-13.jpg","img/1798-14.jpg","img/1798-15.jpg","img/1798-16.jpg","img/1798-17.jpg","img/1798-18.jpg","img/1798-19.jpg","img/1798-20.jpg","img/1798-21.jpg","img/1798-22.jpg","img/1798-23.jpg","img/1798-24.jpg","img/1798-25.jpg","img/1798-26.jpg","img/1798-27.jpg","img/1798-28.jpg","img/1798-29.jpg"],"description":"","decade":2020,"related":["The Artist"]},
-
 {"id":1799,"name":"Focus In North Wales Friday 11th October","year":2024,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"UK","image":["img/1799.jpg"],"description":"","decade":2020,"related":["The Artist"]},
 {"id":1801,"name":"Focus Hull Fruit","year":2016,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"UK","image":["img/1801.jpg"],"description":"","decade":2010,"related":["The Artist"]},
 {"id":1802,"name":"Focus London Under The Bridge","year":2020,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"UK","image":["img/1802.jpg"],"description":"","decade":2020,"related":["The Artist"]},
 {"id":1803,"name":"Focus Teatro Municipal De Niteroi","year":2017,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"Brazil","image":["img/1803.jpg"],"description":"","decade":2010,"related":["The Artist"]},
-
 {"id":1804,"name":"Focus St Peter's, Sudbury","year":2019,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"UK","image":["img/1804.jpg"],"description":"","decade":2010,"related":[]},
 {"id":1805,"name":"Focus Westgate Hall, Canterbury","year":2019,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"UK","image":["img/1805.jpg"],"description":"","decade":2010,"related":[]},
 {"id":1806,"name":"Rick Wakeman Sao Paulo","year":2012,"artist":["Rick Wakeman"],"media":["Flyer"],"genre":["Prog Rock"],"country":"Brazil","image":["img/1806.jpg"],"description":"","decade":2010,"related":["Grumpy Old Rock Star"]},
 {"id":1807,"name":"Focus Rio De Janeiro","year":2014,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"Brazil","image":["img/1807.jpg"],"description":"","decade":2010,"related":["The Artist"]},
-{"id":1808,"name":"Focus En Concierto Buenos Aires","year":2014,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"Argentina","image":["img/1808.jpg","img/1808-2.jpg"],"description":"","decade":2010,"related":["The Artist"]}
+{"id":1808,"name":"Focus En Concierto Buenos Aires","year":2014,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"Argentina","image":["img/1808.jpg","img/1808-2.jpg"],"description":"","decade":2010,"related":["The Artist"]},
+{"id":1809,"name":"Focus Goiania","year":2010,"artist":["Focus"],"media":["Flyer"],"genre":["Prog Rock"],"country":"Brazil","image":["img/1809.jpg"],"description":"","decade":2010,"related":[""]}
 
 
 
